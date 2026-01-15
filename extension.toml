@@ -1,0 +1,7 @@
+id = "moonlight-ii"
+name = "Moonlight II"
+version = "0.1.0"
+schema_version = 1
+authors = ["Shahor <https://github.com/shahor>"]
+description = "A dark theme with a cool blue-ish color palette, ported from VS Code"
+repository = "https://github.com/shahor/zed-moonlight-2"
